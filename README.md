@@ -15,8 +15,6 @@ An editorial portfolio website, recreated and adapted by Zyberlane.
 
 ---
 
-![Project Preview](./assets/cover.webp)
-
 ## Overview
 
 SYNFORM is an editorial portfolio website built around animated handwritten typography, interactive photography and scroll storytelling. The biography, campaigns, case studies and statistics are illustrative sample content, and the photography is editorial reference imagery.
